@@ -1,0 +1,14 @@
+{
+  "matrix": {
+    "clf":["NearestNeighbors",
+    "LinearSVM",
+    "RBFSVM",
+    "GaussianProcess",
+    "DecisionTree",
+    "RandomForest",
+    "NeuralNet",
+    "AdaBoost",
+    "NaiveBayes",
+    "QDA"]
+  }
+}
